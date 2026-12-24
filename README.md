@@ -1,4 +1,4 @@
-﻿# Color Harmony Grader (v1.2)
+# Color Harmony Grader (v1.2)
 
 **By AF-Photography**
 
@@ -12,7 +12,7 @@ An interactive **Subject-First 2D Color Harmony Wheel, Original-Source Eyedroppe
 
 ## Download
 
-Grab the latest ready-to-install release archive from **[Releases](https://github.com/DeadRace/color-harmony-grader/releases/latest)** (`ColorHarmonyGrader-v1.2.zip`).
+Grab the latest ready-to-install release archive from **[Releases](https://github.com/AF-Photography/color-harmony-grader/releases/latest)** (`ColorHarmonyGrader-v1.2.zip`).
 
 - [CHANGELOG.md](CHANGELOG.md) — Version history (`v1.0.0` → `v1.1.0` → `v1.2.0`).
 - [SECURITY.md](SECURITY.md) — Offline threat model, local IPC design, and `PlayerDebugMode` notice.
@@ -86,7 +86,7 @@ flowchart LR
 ## Installation
 
 ### 1. Adobe Lightroom Classic (Windows)
-1. Download `ColorHarmonyGrader-v1.2.zip` from **[Releases](https://github.com/DeadRace/color-harmony-grader/releases/latest)** and extract it to a permanent folder.
+1. Download `ColorHarmonyGrader-v1.2.zip` from **[Releases](https://github.com/AF-Photography/color-harmony-grader/releases/latest)** and extract it to a permanent folder.
 2. Open **Adobe Lightroom Classic** → **File** → **Plug-in Manager...**.
 3. Click **Add**, select the extracted `ColorHarmonyGrader.lrplugin` folder, and click **Done**.
 4. Launch anytime from **Library** (or **File**) → **Plug-in Extras** → **Open Color Harmony Grader...**.
